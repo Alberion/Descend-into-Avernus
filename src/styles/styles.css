@@ -1,0 +1,12 @@
+/* ===========================================================================
+   ARCANE CODEX DESIGN SYSTEM — global entry point.
+   A manifest of @imports — no rules here. Everything it transitively imports
+   ships to the app (tokens + webfonts).
+   =========================================================================== */
+
+@import url("./tokens/fonts.css");
+@import url("./tokens/colors.css");
+@import url("./tokens/elements.css");
+@import url("./tokens/typography.css");
+@import url("./tokens/spacing.css");
+@import url("./tokens/base.css");

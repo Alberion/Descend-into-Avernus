@@ -1,0 +1,50 @@
+/* ===========================================================================
+   APP CHROME — page-transition + gilded scrollbar.
+   Ported from the Arcane Codex UI-kit index.html.
+   =========================================================================== */
+
+html,
+body {
+  margin: 0;
+  background: var(--bg-page);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Page enter — visible by default; the fade only runs as a motion-safe
+   enhancement so content can never be trapped hidden. */
+.page-enter {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter {
+    animation: fadeUp var(--dur-slow) var(--ease-out);
+  }
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Codex scrollbar — thin, gilded (WebKit). The thin/Firefox variant comes
+   from tokens/base.css. */
+::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-abyss);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-slate);
+  border-radius: 6px;
+  border: 3px solid var(--color-abyss);
+}

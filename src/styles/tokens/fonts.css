@@ -1,0 +1,14 @@
+/* ===========================================================================
+   ARCANE CODEX — WEBFONTS
+   Loaded from Google Fonts. If you self-host, replace these @import lines with
+   local @font-face rules pointing at the binaries.
+
+   NOTE TO MAINTAINER: the moodboard named bespoke faces ("Eldritch Serif",
+   "Luminora Sans"). These are the closest high-quality free matches:
+     Display / Heading  → Cinzel   (Trajan-esque carved capitals)
+     Body / UI          → Mulish   (warm humanist sans)
+     Reading serif      → Spectral (lore & long-form)
+     Handwritten note   → Caveat   (journal marginalia)
+   =========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@400;500;600;700&display=swap");

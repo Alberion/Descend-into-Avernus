@@ -1,0 +1,92 @@
+/* ===========================================================================
+   ARCANE CODEX — ELEMENTAL THEME LAYER
+   Nine elements + Blood/War. Each: main / soft (background) / border / glow /
+   text-safe (readable on dark). Apply via .el-<name> scope or the tokens.
+   =========================================================================== */
+
+:root {
+  /* FLAME — fire, passion, destruction, fire-class, ember quests */
+  --el-flame:            #E0622E;
+  --el-flame-soft:       rgba(224,98,46,0.14);
+  --el-flame-border:     rgba(224,98,46,0.45);
+  --el-flame-glow:       rgba(224,98,46,0.55);
+  --el-flame-text:       #F4956A;
+
+  /* STORM — lightning, chaos, speed, storm-class */
+  --el-storm:            #9B6BD6;
+  --el-storm-soft:       rgba(155,107,214,0.14);
+  --el-storm-border:     rgba(155,107,214,0.45);
+  --el-storm-glow:       rgba(155,107,214,0.55);
+  --el-storm-text:       #C29CEC;
+
+  /* STONE — earth, defense, endurance, stone-class */
+  --el-stone:            #C9A24B;
+  --el-stone-soft:       rgba(201,162,75,0.14);
+  --el-stone-border:     rgba(201,162,75,0.45);
+  --el-stone-glow:       rgba(201,162,75,0.50);
+  --el-stone-text:       #DDBE78;
+
+  /* TIDE — water, flow, healing, tide-class */
+  --el-tide:             #2FA7B5;
+  --el-tide-soft:        rgba(47,167,181,0.14);
+  --el-tide-border:      rgba(47,167,181,0.45);
+  --el-tide-glow:        rgba(47,167,181,0.55);
+  --el-tide-text:        #5FCBD7;
+
+  /* FROST — ice, stillness, control, frost-class */
+  --el-frost:            #8FD0E8;
+  --el-frost-soft:       rgba(143,208,232,0.14);
+  --el-frost-border:     rgba(143,208,232,0.45);
+  --el-frost-glow:       rgba(143,208,232,0.50);
+  --el-frost-text:       #B6E2F2;
+
+  /* SHADOW — dark, secrets, the unknown, shadow-class */
+  --el-shadow:           #7E6BC0;
+  --el-shadow-soft:      rgba(126,107,192,0.16);
+  --el-shadow-border:    rgba(126,107,192,0.45);
+  --el-shadow-glow:      rgba(126,107,192,0.55);
+  --el-shadow-text:      #A491DC;
+
+  /* LIGHT — radiance, healing, holy, light-class */
+  --el-light:            #E8C45E;
+  --el-light-soft:       rgba(232,196,94,0.16);
+  --el-light-border:     rgba(232,196,94,0.50);
+  --el-light-glow:       rgba(232,196,94,0.60);
+  --el-light-text:       #F2D885;
+
+  /* NATURE — life, growth, the wild, nature-class */
+  --el-nature:           #7AA84B;
+  --el-nature-soft:      rgba(122,168,75,0.14);
+  --el-nature-border:    rgba(122,168,75,0.45);
+  --el-nature-glow:      rgba(122,168,75,0.50);
+  --el-nature-text:      #A0C977;
+
+  /* ARCANE — pure magic, mystery, the weave, arcane-class */
+  --el-arcane:           #4A90E2;
+  --el-arcane-soft:      rgba(74,144,226,0.14);
+  --el-arcane-border:    rgba(74,144,226,0.45);
+  --el-arcane-glow:      rgba(74,144,226,0.55);
+  --el-arcane-text:      #7FB2F0;
+
+  /* BLOOD / WAR — conflict, sacrifice, the front line */
+  --el-blood:            #C2412F;
+  --el-blood-soft:       rgba(194,65,47,0.14);
+  --el-blood-border:     rgba(194,65,47,0.45);
+  --el-blood-glow:       rgba(194,65,47,0.55);
+  --el-blood-text:       #DD7565;
+}
+
+/* ---------------------------------------------------------------------------
+   ELEMENT SCOPES — set --el-current* so generic components inherit the theme.
+   Usage: <div class="el-flame"> … reads var(--el-current) … </div>
+   --------------------------------------------------------------------------- */
+.el-flame  { --el-current: var(--el-flame);  --el-current-soft: var(--el-flame-soft);  --el-current-border: var(--el-flame-border);  --el-current-glow: var(--el-flame-glow);  --el-current-text: var(--el-flame-text); }
+.el-storm  { --el-current: var(--el-storm);  --el-current-soft: var(--el-storm-soft);  --el-current-border: var(--el-storm-border);  --el-current-glow: var(--el-storm-glow);  --el-current-text: var(--el-storm-text); }
+.el-stone  { --el-current: var(--el-stone);  --el-current-soft: var(--el-stone-soft);  --el-current-border: var(--el-stone-border);  --el-current-glow: var(--el-stone-glow);  --el-current-text: var(--el-stone-text); }
+.el-tide   { --el-current: var(--el-tide);   --el-current-soft: var(--el-tide-soft);   --el-current-border: var(--el-tide-border);   --el-current-glow: var(--el-tide-glow);   --el-current-text: var(--el-tide-text); }
+.el-frost  { --el-current: var(--el-frost);  --el-current-soft: var(--el-frost-soft);  --el-current-border: var(--el-frost-border);  --el-current-glow: var(--el-frost-glow);  --el-current-text: var(--el-frost-text); }
+.el-shadow { --el-current: var(--el-shadow); --el-current-soft: var(--el-shadow-soft); --el-current-border: var(--el-shadow-border); --el-current-glow: var(--el-shadow-glow); --el-current-text: var(--el-shadow-text); }
+.el-light  { --el-current: var(--el-light);  --el-current-soft: var(--el-light-soft);  --el-current-border: var(--el-light-border);  --el-current-glow: var(--el-light-glow);  --el-current-text: var(--el-light-text); }
+.el-nature { --el-current: var(--el-nature); --el-current-soft: var(--el-nature-soft); --el-current-border: var(--el-nature-border); --el-current-glow: var(--el-nature-glow); --el-current-text: var(--el-nature-text); }
+.el-arcane { --el-current: var(--el-arcane); --el-current-soft: var(--el-arcane-soft); --el-current-border: var(--el-arcane-border); --el-current-glow: var(--el-arcane-glow); --el-current-text: var(--el-arcane-text); }
+.el-blood  { --el-current: var(--el-blood);  --el-current-soft: var(--el-blood-soft);  --el-current-border: var(--el-blood-border);  --el-current-glow: var(--el-blood-glow);  --el-current-text: var(--el-blood-text); }

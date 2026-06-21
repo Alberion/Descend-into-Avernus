@@ -1,0 +1,73 @@
+/* ===========================================================================
+   ARCANE CODEX — COLOR SYSTEM
+   Deep navy archive, warm gold, arcane blue, with a 9-element elemental layer.
+   Base values first, then semantic aliases.
+   =========================================================================== */
+
+:root {
+  /* --- Core neutrals: the abyssal navy stack --------------------------------- */
+  --color-abyss:            #0B0E1C; /* deepest background — page void */
+  --color-deep:             #10142A; /* primary dark background */
+  --color-midnight:         #161E36; /* raised panels / nav rail */
+  --color-twilight:         #1E2746; /* elevated surface */
+  --color-slate:            #2E3A5C; /* borders, dividers, inactive */
+  --color-slate-soft:       #3A4258; /* muted UI fills */
+
+  /* --- Parchment (light / journal mode) ------------------------------------- */
+  --color-parchment:        #ECDDB9; /* aged paper */
+  --color-parchment-deep:   #D8C79A; /* shadowed paper / edges */
+  --color-parchment-ink:    #3A2E1C; /* ink on parchment */
+
+  /* --- Brand accents -------------------------------------------------------- */
+  --color-gold:             #D8A84E; /* primary magical accent */
+  --color-gold-bright:      #EBC474; /* hover / highlight gold */
+  --color-gold-deep:        #A67C33; /* pressed / engraved gold */
+  --color-arcane:           #4A90E2; /* secondary arcane-blue accent */
+  --color-arcane-bright:    #6BA8F0; /* hover arcane */
+  --color-arcane-deep:      #2E63B0; /* pressed arcane */
+
+  /* --- Text ----------------------------------------------------------------- */
+  --color-ink-bright:       #F4ECD8; /* primary text — warm bone-white */
+  --color-ink:              #E4DCC8; /* default body on dark */
+  --color-ink-muted:        #A9B2C9; /* secondary text — muted slate-blue */
+  --color-ink-faint:        #6E778F; /* metadata / disabled */
+
+  /* --- Functional semantics ------------------------------------------------- */
+  --color-success:          #5FA86B; /* completed / safe */
+  --color-warning:          #E0A23C; /* caution */
+  --color-danger:           #C2412F; /* failed / danger */
+  --color-info:             #4A90E2; /* info / arcane */
+
+  /* --- Glows (used in box-shadow / drop-shadow) ----------------------------- */
+  --glow-gold:              rgba(216,168,78,0.45);
+  --glow-arcane:            rgba(74,144,226,0.50);
+
+  /* =========================================================================
+     SEMANTIC ALIASES — reference these in components, not the raw values above
+     ========================================================================= */
+  --bg-page:                var(--color-abyss);
+  --bg-base:                var(--color-deep);
+  --bg-rail:                var(--color-midnight);
+  --surface-card:           #18203A;
+  --surface-card-raised:    var(--color-twilight);
+  --surface-glass:          rgba(24,32,58,0.72);
+  --surface-hover:          rgba(74,144,226,0.10);
+  --surface-selected:       rgba(216,168,78,0.12);
+
+  --border-subtle:          #232C49;
+  --border-default:         var(--color-slate);
+  --border-strong:          #41507A;
+  --border-gold:            rgba(216,168,78,0.42);
+  --border-arcane:          rgba(74,144,226,0.40);
+
+  --text-display:           var(--color-gold);
+  --text-heading:           var(--color-ink-bright);
+  --text-body:              var(--color-ink);
+  --text-muted:             var(--color-ink-muted);
+  --text-faint:             var(--color-ink-faint);
+  --text-on-gold:           #1A1408;
+  --text-link:              var(--color-arcane-bright);
+
+  --accent-primary:         var(--color-gold);
+  --accent-secondary:       var(--color-arcane);
+}
